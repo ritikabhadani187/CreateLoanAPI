@@ -1,0 +1,8 @@
+{
+  "createLoanApp": {
+    "loanAppId": { "class": "SMPL", "type": "String" },
+    "borrowerId": { "class": "SMPL", "type": "String" },
+    "requestedAmount": { "class": "SMPL", "type": "Double" },
+    "status": { "class": "SMPL", "type": "String" }
+  }
+}

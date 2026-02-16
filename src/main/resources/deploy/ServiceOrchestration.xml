@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ServiceOrchestration>
+
+    <Request name="createLoanApp">
+
+        <Validators>
+            <Validator bean="mandatoryFieldValidator"/>
+        </Validators>
+
+        <Processors>
+            <Processor bean="createLoanAppProcessor"/>
+        </Processors>
+
+    </Request>
+
+</ServiceOrchestration>
