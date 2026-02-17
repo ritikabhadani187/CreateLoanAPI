@@ -36,7 +36,7 @@ public class OrchestrationFramework {
 
                 if (request.getAttribute("name").equals(serviceName)) {
 
-                    // 🔹 Run Validators
+
                     NodeList validators = request.getElementsByTagName("Validator");
                     for (int j = 0; j < validators.getLength(); j++) {
 
@@ -49,7 +49,7 @@ public class OrchestrationFramework {
                         validator.validate(context);
                     }
 
-                    // 🔹 Run Processors
+
                     NodeList processors = request.getElementsByTagName("Processor");
                     for (int j = 0; j < processors.getLength(); j++) {
 

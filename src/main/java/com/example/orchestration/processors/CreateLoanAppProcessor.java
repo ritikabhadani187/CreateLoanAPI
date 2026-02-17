@@ -1,6 +1,7 @@
 package com.example.orchestration.processors;
 
 import com.example.orchestration.entities.LoanApp;
+import com.example.orchestration.entities.LoanStatus;
 import com.example.orchestration.execution.ExecutionContext;
 import com.example.orchestration.processors.Processor;
 import com.example.orchestration.repositories.LoanAppRepository;
@@ -19,7 +20,7 @@ public class CreateLoanAppProcessor implements Processor {
         loan.setBorrowerId((String) context.get("borrowerId"));
         loan.setRequestedAmount(
                 Double.valueOf(context.get("requestedAmount").toString()));
-        loan.setStatus("CREATED");
+        loan.setStatus(LoanStatus.CREATED);
 
         repository.save(loan);
 

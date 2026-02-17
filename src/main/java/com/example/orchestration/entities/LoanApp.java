@@ -18,8 +18,9 @@ public class LoanApp {
     private String borrowerId;
     @Column(name="requested_amount")
     private Double requestedAmount;
+    @Enumerated(EnumType.STRING)
     @Column(name="status")
-    private String status;
+    private LoanStatus status;
 
 
 }

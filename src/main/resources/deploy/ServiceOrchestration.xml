@@ -14,4 +14,23 @@
 
     </Request>
 
+    <Request name="updateLoanStatus">
+        <Validators>
+            <Validator bean="mandatoryFieldValidator"/>
+
+        </Validators>
+        <Processors>
+            <Processor bean="updateLoanStatusProcessor"/>
+        </Processors>
+    </Request>
+    <Request name="deleteLoan">
+        <Validators>
+            <Validator bean="mandatoryFieldValidator"/>
+
+        </Validators>
+        <Processors>
+            <Processor bean="deleteLoanProcessor"/>
+        </Processors>
+    </Request>
+
 </ServiceOrchestration>
