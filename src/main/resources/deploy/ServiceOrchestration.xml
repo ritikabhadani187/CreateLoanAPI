@@ -6,6 +6,8 @@
 
         <Validators>
             <Validator bean="mandatoryFieldValidator"/>
+            <Validator bean="loanAmountValidator"/>
+            <Validator bean="duplicateLoanValidator"/>
         </Validators>
 
         <Processors>

@@ -11,6 +11,8 @@ public class MandatoryFieldValidator implements Validator {
 
         if (context.get("loanAppId") == null)
             throw new RuntimeException("loanAppId is mandatory");
+        if (context.get("requestedAmount") == null)
+            throw new RuntimeException("requestedAmount is mandatory");
 
         if (context.get("borrowerId") == null)
             throw new RuntimeException("borrowerId is mandatory");
